@@ -1,183 +1,294 @@
-<div align="center">
+\<div align="center">
 
-# Nader Elsayed
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0D1117,50:102A43,100:0D1117&text=NADER%20ELSAYED&fontSize=52&fontColor=FFFFFF&animation=fadeIn&stroke=36BCF7&strokeWidth=1&desc=AI%20%26%20MACHINE%20LEARNING%20ENGINEER&descSize=16&descAlignY=72&descColor=36BCF7](https://capsule-render.vercel.app/api?type=venom\&height=230\&color=0:0D1117,50:102A43,100:0D1117\&text=NADER%20ELSAYED\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&stroke=36BCF7\&strokeWidth=1\&desc=AI%20%26%20MACHINE%20LEARNING%20ENGINEER\&descSize=16\&descAlignY=72\&descColor=36BCF7)"/>
 
-### AI & Software Engineering Enthusiast
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Artificial+Intelligence+Enthusiast;Computer+Vision+Developer;Building+Intelligent+Solutions" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Computer+Vision;Building+Intelligent+Systems;Turning+Ideas+Into+Real+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Computer+Vision;Building+Intelligent+Systems;Turning+Ideas+Into+Real+Solutions)" />
 
-<p>
-  <a href="https://github.com/naderrelsayedd">
-    <img src="https://komarev.com/ghpvc/?username=naderrelsayedd&style=flat-square&color=blue" alt="Profile Views"/>
-  </a>
-</p>
+\<br/>\<br/>
 
-</div>
+\<a href="[https://github.com/naderrelsayedd](https://github.com/naderrelsayedd)">
+\<img src="[https://komarev.com/ghpvc/?username=naderrelsayedd&style=for-the-badge&color=0D1117&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=naderrelsayedd\&style=for-the-badge\&color=0D1117\&label=PROFILE+VIEWS)"/>
+\</a>
 
----
+\<a href="[https://github.com/naderrelsayedd?tab=followers](https://github.com/naderrelsayedd?tab=followers)">
+\<img src="[https://img.shields.io/github/followers/naderrelsayedd?style=for-the-badge&color=0D1117&labelColor=0D1117&logo=github&logoColor=36BCF7](https://img.shields.io/github/followers/naderrelsayedd?style=for-the-badge\&color=0D1117\&labelColor=0D1117\&logo=github\&logoColor=36BCF7)"/>
+\</a>
 
-## About Me
+\</div>
 
-I'm a Computer Science & Engineering student specializing in **Artificial Intelligence Science**, passionate about building intelligent systems and solving real-world problems through technology.
+\<br/>
 
-My interests include:
+\<div align="center">
+
+### `01 / ABOUT ME`
+
+\</div>
+
+I'm **Nader Elsayed**, a Computer Science & Engineering student specializing in **Artificial Intelligence Science** at Alamein International University.
+
+I'm passionate about exploring intelligent technologies and developing practical solutions using programming, data, and computational techniques.
+
+My primary interests revolve around:
 
 - Artificial Intelligence & Machine Learning
 - Computer Vision & Digital Image Processing
 - Data Science & Data Analysis
-- Software Development & Problem Solving
 - Intelligent Automation & AI Agents
+- Software Engineering & Problem Solving
 
-I enjoy exploring new technologies, experimenting with ideas, and turning concepts into practical applications.
+I believe in learning through experimentation, building real-world projects, and continuously improving my technical skills.
 
-**Currently focused on:** AI, Computer Vision, and building intelligent software solutions.
-
----
-
-## Tech Stack
-
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,r" />
-</p>
-
-### AI & Data Science
-<p>
-<img src="https://skillicons.dev/icons?i=opencv,sqlite" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-</p>
-
-### Development Tools & Technologies
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,flutter" />
-</p>
-
-### Design & Creative Tools
-<p>
-<img src="https://skillicons.dev/icons?i=photoshop,illustrator" />
-</p>
+**Current Mission:** Building intelligent systems and developing a strong foundation in AI and Machine Learning.
 
 ---
 
-## Featured Projects
+\<div align="center">
 
-### 01. AI-Powered Design Agents System
-**Python | Ollama | Qwen3 | SQLite | Multi-Agent Architecture**
+### `02 / TECH ARSENAL`
 
-A local-first AI-powered system designed to automate professional graphic design workflows through specialized AI agents.
+*Technologies and tools I work with and explore.*
 
-- Client-specific brand identity understanding.
+\</div>
+
+\<table align="center">
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3 align="center">Programming Languages\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=python,java,cpp,r&theme=dark](https://skillicons.dev/icons?i=python,java,cpp,r\&theme=dark)" />
+\</p>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3 align="center">AI & Data Science\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=opencv&theme=dark](https://skillicons.dev/icons?i=opencv\&theme=dark)"/>
+\<br/>\<br/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white](https://img.shields.io/badge/Ollama-000000?style=flat-square\&logo=ollama\&logoColor=white)"/>
+\</p>
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3 align="center">Development\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,sqlite,mysql&theme=dark](https://skillicons.dev/icons?i=flutter,dart,firebase,sqlite,mysql\&theme=dark)"/>
+\</p>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3 align="center">Tools & Platforms\</h3>
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,androidstudio\&theme=dark)"/>
+\</p>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<div align="center">
+
+### `03 / FEATURED PROJECTS`
+
+*Selected projects demonstrating my technical interests and practical experience.*
+
+\</div>
+
+\<table width="100%">
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>01. AI-Powered Design Agents\</h3>
+
+\<img src="[https://img.shields.io/badge/AI-Multi--Agent%20Systems-36BCF7?style=flat-square](https://img.shields.io/badge/AI-Multi--Agent%20Systems-36BCF7?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)"/>
+
+**Python · Ollama · Qwen3 · SQLite**
+
+A local-first AI system designed to transform professional graphic design workflows through specialized intelligent agents.
+
+- Brand identity understanding.
 - Intelligent creative planning.
 - AI-assisted design execution.
-- Automated design review and quality assessment.
-- Integration with Adobe Photoshop and Illustrator.
+- Automated design review.
+- Adobe Photoshop & Illustrator integration.
 
-**Status:** In Development
+\</td>
+\<td width="50%" valign="top">
 
-### 02. Car License Plate Detection
-**Python | OpenCV | NumPy | SciPy | Digital Image Processing**
+\<h3>02. Car License Plate Detection\</h3>
 
-A computer vision project focused on detecting and processing vehicle license plates using classical image processing techniques.
+\<img src="[https://img.shields.io/badge/Computer-Vision-36BCF7?style=flat-square](https://img.shields.io/badge/Computer-Vision-36BCF7?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Domain-Image%20Processing-blue?style=flat-square](https://img.shields.io/badge/Domain-Image%20Processing-blue?style=flat-square)"/>
+
+**Python · OpenCV · NumPy · SciPy**
+
+A computer vision project focused on detecting and processing vehicle license plates using image processing techniques.
+
+**My Contribution: Enhancement & Restoration**
 
 - Image enhancement and restoration.
 - Noise reduction and filtering.
 - Frequency-domain processing.
-- Image analysis and visualization.
+- Image quality analysis.
 
-**Repository:** [View Project](https://github.com/youssifgeorgehalem-maker/car-license-plate-detection)
+\<a href="[https://github.com/youssifgeorgehalem-maker/car-license-plate-detection](https://github.com/youssifgeorgehalem-maker/car-license-plate-detection)">View Repository →\</a>
 
-### 03. QIMAM — Education Center Management
-**Flutter | Firebase | Firebase Authentication**
+\</td>
+\</tr>
 
-A smart education-center management application designed to streamline daily operations.
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>03. QIMAM\</h3>
+
+\<img src="[https://img.shields.io/badge/Mobile-Flutter-36BCF7?style=flat-square](https://img.shields.io/badge/Mobile-Flutter-36BCF7?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Backend-Firebase-orange?style=flat-square](https://img.shields.io/badge/Backend-Firebase-orange?style=flat-square)"/>
+
+**Flutter · Dart · Firebase**
+
+An educational center management application designed to digitize daily operations.
 
 - Student and group management.
 - Attendance tracking.
 - Teacher authentication.
-- Real-time data synchronization.
+- Real-time synchronization.
 
-**Status:** Completed & Deployed
+\</td>
+\<td width="50%" valign="top">
 
-### 04. iWish — Collaborative Wishlist Application
-**Java | JavaFX | Client-Server Architecture**
+\<h3>04. iWish\</h3>
 
-A collaborative wishlist application that allows friends to contribute financially toward purchasing gifts for one another.
+\<img src="[https://img.shields.io/badge/Development-Java-36BCF7?style=flat-square](https://img.shields.io/badge/Development-Java-36BCF7?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Architecture-Client--Server-blue?style=flat-square](https://img.shields.io/badge/Architecture-Client--Server-blue?style=flat-square)"/>
+
+**Java · JavaFX · Database**
+
+A collaborative wishlist application that allows friends to contribute financially toward purchasing gifts.
 
 - Collaborative contributions.
 - Contribution tracking.
 - Remaining balance calculation.
 - Client-server communication.
 
-**Role:** QA & Integration Lead
+**My Role:** QA & Integration Lead.
 
-### 05. Makarem — Flight Booking System
-**Java | Object-Oriented Programming | UML**
+\<a href="[https://github.com/RodinaHasaan/FT1](https://github.com/RodinaHasaan/FT1)">View Repository →\</a>
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+\<h3>05. Makarem — Flight Booking System\</h3>
+
+**Java · Object-Oriented Programming · UML**
 
 A flight booking application developed to demonstrate object-oriented programming principles and software design concepts.
 
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=naderrelsayedd&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naderrelsayedd&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=naderrelsayedd&theme=tokyonight&hide_border=true" />
-
-</div>
+\</div>
 
 ---
 
-## Education & Certifications
+\<div align="center">
+
+### `04 / GITHUB ANALYTICS`
+
+*An overview of my GitHub activity and development statistics.*
+
+\<br/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=naderrelsayedd&show_icons=true&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=naderrelsayedd\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=36BCF7\&icon_color=36BCF7\&text_color=C9D1D9\&rank_icon=github)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=naderrelsayedd&layout=compact&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=naderrelsayedd\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=36BCF7\&text_color=C9D1D9)"/>
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=naderrelsayedd&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7&sideLabels=C9D1D9&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=naderrelsayedd\&hide_border=true\&background=0D1117\&ring=36BCF7\&fire=36BCF7\&currStreakLabel=36BCF7\&sideLabels=C9D1D9\&dates=888888\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### `05 / EDUCATION`
+
+\</div>
 
 **Alamein International University**
 
-B.Sc. in Computer Science and Engineering  
-Artificial Intelligence Science
+Bachelor of Computer Science and Engineering
+Specialization: Artificial Intelligence Science
 
-**Selected Certifications & Learning:**
+\<br/>
 
-- Java Programming — HackerRank
-- Introduction to Image Processing — MathWorks
-- Practical Python for AI Coding — KAIST
-- Object-Oriented Programming in Java — UC San Diego
-- Inferential Statistics — Duke University
-- Introduction to R Programming for Data Science — IBM
+**Selected Certifications & Learning**
 
----
-
-## Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/nader-elsayed-55599a366">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.behance.net/naderelsayed28">
-<img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"/>
-</a>
-
-<a href="https://github.com/naderrelsayedd">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+| Certification                                  | Organization    |
+| ---------------------------------------------- | --------------- |
+| Java Programming                               | HackerRank      |
+| Introduction to Image Processing               | MathWorks       |
+| Practical Python for AI Coding                 | KAIST           |
+| Object-Oriented Programming in Java            | UC San Diego    |
+| Inferential Statistics                         | Duke University |
+| Introduction to R Programming for Data Science | IBM             |
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### "Turning ideas into intelligent solutions."
+### `06 / CURRENTLY EXPLORING`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer"/>
+\<br/>
 
-</div>
+\<img src="[https://img.shields.io/badge/Machine%20Learning-36BCF7?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-36BCF7?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Deep%20Learning-1428A0?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/Deep%20Learning-1428A0?style=for-the-badge\&logo=pytorch\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Computer%20Vision-0D1117?style=for-the-badge&logo=opencv&logoColor=36BCF7](https://img.shields.io/badge/Computer%20Vision-0D1117?style=for-the-badge\&logo=opencv\&logoColor=36BCF7)"/>
+\<img src="[https://img.shields.io/badge/AI%20Agents-0D1117?style=for-the-badge&logo=ollama&logoColor=36BCF7](https://img.shields.io/badge/AI%20Agents-0D1117?style=for-the-badge\&logo=ollama\&logoColor=36BCF7)"/>
+
+\<br/>\<br/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### `07 / LET'S CONNECT`
+
+\<p>Interested in AI, Machine Learning, collaboration, and innovative ideas?\</p>
+
+\<a href="[https://www.linkedin.com/in/nader-elsayed-55599a366](https://www.linkedin.com/in/nader-elsayed-55599a366)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.behance.net/naderelsayed28](https://www.behance.net/naderelsayed28)"> \<img src="[https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white](https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge\&logo=behance\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/naderrelsayedd](https://github.com/naderrelsayedd)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**"Turning ideas into intelligent solutions."**
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:102A43,100:0D1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,50:102A43,100:0D1117\&height=110\&section=footer)"/>
+
+\</div>
