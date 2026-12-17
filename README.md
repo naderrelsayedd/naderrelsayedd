@@ -292,3 +292,10 @@ Specialization: Artificial Intelligence Science
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:102A43,100:0D1117&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:36BCF7,50:102A43,100:0D1117\&height=110\&section=footer)"/>
 
 \</div>
+<div align="center">
+
+## Contribution Activity
+
+<img src="https://raw.githubusercontent.com/naderrelsayedd/naderrelsayedd/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
